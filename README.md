@@ -1,54 +1,52 @@
 # Carlos Gatón
 
-### Data Scientist & Machine Learning Engineer
+### Junior Data Scientist | Applied Machine Learning & Predictive Modeling
 
-MSc in Data Science focused on turning complex data into reproducible analyses and predictive models. My work combines statistical modeling, machine learning, and deep learning, with particular experience in survival analysis and multistep time-series forecasting.
+MSc in Data Science with a background in Physics. I build reproducible data science workflows for predictive problems, from data preparation and statistical analysis to model evaluation and interpretation.
 
-I am currently seeking entry-level opportunities in Data Science and Machine Learning Engineering in Barcelona or remote.
+My portfolio includes survival modeling with clinical data, multistep time-series forecasting, and a text-classification benchmark.
+
+Based in Barcelona, Spain. Open to entry-level Data Scientist and Machine Learning Engineer opportunities in Barcelona or remotely.
 
 [LinkedIn](https://www.linkedin.com/in/cgaton0)
 
+## Currently building
+
+### [NLP & LLM Text Intelligence](https://github.com/cgaton0/NLP-and-LLM-Text-Intelligence)
+
+A reproducible benchmark for multi-label emotion classification using GoEmotions. The current version maps fine-grained labels to seven emotion categories and implements a TF-IDF and Logistic Regression baseline, with validation-based threshold selection and held-out test evaluation. Neural and pretrained language models are planned extensions.
+
 ## Featured projects
-
-### [TCGA-PAAD Survival Modeling](https://github.com/cgaton0/tcga-paad-survival-modeling)
-
-End-to-end survival analysis of pancreatic cancer using clinical data from 185 TCGA-PAAD patients.
-
-- Integrated and preprocessed multiple clinical data sources.
-- Compared Kaplan–Meier analysis and Cox regression with a Cox-based neural network built with PyCox and PyTorch.
-- Evaluated predictive performance with the concordance index and explained model predictions with SHAP.
-- Achieved a C-index in the 0.6–0.7 range; the repository includes the complete MSc thesis, notebooks, and trained model artifacts.
-
-`Python` `Pandas` `Lifelines` `PyTorch` `PyCox` `SHAP`
 
 ### [Deep Learning Weather Forecasting](https://github.com/cgaton0/deep-learning-weather-forecasting)
 
-Reproducible deep-learning pipeline for 24-hour multistep temperature forecasting on the Jena Climate dataset.
+Built a modular pipeline to predict the next 24 hours of temperature from the previous 72 hours of multivariate weather observations.
 
-- Built a CNN–BiLSTM model using 72 hours of observations to predict the following 24 hours simultaneously.
-- Implemented leakage-safe preprocessing, temporal splits, feature scaling, sliding windows, training, evaluation, and artifact generation.
-- Structured the project as a modular command-line pipeline with automated data download and configurable preprocessing.
-- Test results: RMSE 3.94 °C, MAE 3.04 °C, correlation 0.906, and R² 0.745.
+- Implemented chronological data splits, train-only scaling, sliding-window generation, CNN–BiLSTM training, and global and horizon-level evaluation.
+- Reported test RMSE of 3.94 °C, MAE of 3.04 °C, correlation of 0.906, and R² of 0.745.
+- The repository notebook documents the workflow and results; generated output files are intentionally excluded from version control.
 
-`Python` `TensorFlow` `Keras` `Scikit-learn` `Pandas` `Time Series`
+`Python` `Pandas` `scikit-learn` `TensorFlow` `Keras`
 
-## Currently building
+### [TCGA-PAAD Survival Modeling](https://github.com/cgaton0/tcga-paad-survival-modeling)
 
-### [Reinforcement Learning for Blackjack](https://github.com/cgaton0/blackjack-rl)
+Analyzed clinical data from 185 patients with pancreatic cancer to investigate prognostic factors and compare statistical and neural survival models.
 
-A comparative implementation of tabular reinforcement-learning agents in a stochastic Blackjack environment, with a common evaluation framework for policies and learning behavior.
+- Integrated and prepared multiple clinical data sources; used Kaplan–Meier analysis, Cox regression, and a Cox-based neural model.
+- Evaluated the neural model with five-fold cross-validation: mean C-index 0.5655, with fold scores from 0.4577 to 0.7161.
+- Used SHAP to examine feature contributions. The repository includes the MSc thesis, notebooks, and model artifacts.
+
+`Python` `Pandas` `Lifelines` `PyTorch` `PyCox` `SHAP`
 
 ## Technical toolkit
 
-- **Programming and data:** Python, SQL, Pandas, NumPy
-- **Machine learning:** Scikit-learn, feature engineering, model selection, evaluation, Optuna
-- **Deep learning:** PyTorch, TensorFlow, Keras, CNNs, RNNs, Transformers
-- **Specialized methods:** survival analysis, time-series forecasting, reinforcement learning, SHAP
-- **Visualization and BI:** Matplotlib, Seaborn, Plotly, Power BI
-- **Workflow:** Git, GitHub, Jupyter, reproducible project structures
+- **Programming and data:** Python, Pandas, NumPy, SQL
+- **Machine learning:** scikit-learn, feature engineering, model evaluation
+- **Deep learning:** PyTorch, TensorFlow, Keras
+- **Methods:** survival analysis, time-series forecasting, multi-label text classification, SHAP
+- **Workflow:** Git, Jupyter, YAML configuration, reproducible pipelines
 
-## Background
+## Education
 
-- **MSc in Data Science — Universitat Oberta de Catalunya**, completed February 2026
-- Based in **Barcelona, Spain**
-- Available for Data Scientist and Machine Learning Engineer roles
+**MSc in Data Science** — Universitat Oberta de Catalunya, completed February 2026  
+**BSc in Physics** — Universitat de Barcelona
