@@ -4,7 +4,7 @@
 
 MSc in Data Science with a background in Physics. I build reproducible data science workflows for predictive problems, from data preparation and statistical analysis to model evaluation and interpretation.
 
-My portfolio includes survival modeling with clinical data, multistep time-series forecasting, and a text-classification benchmark.
+My portfolio includes clinical survival modeling, multistep time-series forecasting, a multi-label text-classification benchmark, and SQL analysis of e-commerce delivery and review data.
 
 Based in Barcelona, Spain. Open to entry-level Data Scientist and Machine Learning Engineer opportunities in Barcelona or remotely.
 
