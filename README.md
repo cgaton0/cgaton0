@@ -24,7 +24,6 @@ Built a modular pipeline to predict the next 24 hours of temperature from the pr
 
 - Implemented chronological data splits, train-only scaling, sliding-window generation, CNN–BiLSTM training, and global and horizon-level evaluation.
 - Reported test RMSE of 3.94 °C, MAE of 3.04 °C, correlation of 0.906, and R² of 0.745.
-- The repository notebook documents the workflow and results; generated output files are intentionally excluded from version control.
 
 `Python` `Pandas` `scikit-learn` `TensorFlow` `Keras`
 
@@ -37,6 +36,16 @@ Analyzed clinical data from 185 patients with pancreatic cancer to investigate p
 - Used SHAP to examine feature contributions. The repository includes the MSc thesis, notebooks, and model artifacts.
 
 `Python` `Pandas` `Lifelines` `PyTorch` `PyCox` `SHAP`
+
+### [Olist E-Commerce SQL Analysis](https://github.com/cgaton0/olist-ecommerce-sql-analysis)
+
+Built a PostgreSQL analysis of delivery performance, customer reviews, product categories, and seller activity using the version-pinned Olist Brazilian E-Commerce dataset.
+
+- Created raw and constrained core schemas, reusable analytical views, and data-quality checks for keys, relationships, values, and timestamp anomalies.
+- Developed four analyses using CTEs, conditional aggregation, percentile calculations, and window functions for rolling metrics and rankings.
+- Found that 62.36% of late-delivery orders had an average review score of 2 or lower, compared with 9.19% of early-delivery orders. This is a descriptive association, not evidence of causation.
+
+`PostgreSQL`  `SQL`  `Python`  `KaggleHub`
 
 ## Technical toolkit
 
