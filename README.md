@@ -40,11 +40,11 @@ Analyzed clinical data from 185 patients with pancreatic cancer to investigate p
 
 ### [Olist E-Commerce SQL Analysis](https://github.com/cgaton0/olist-ecommerce-sql-analysis)
 
-Built a PostgreSQL analysis of delivery performance, customer reviews, product categories, and seller activity using the version-pinned Olist Brazilian E-Commerce dataset.
+Built a PostgreSQL descriptive analysis of delivery performance, customer reviews, product categories, and seller activity using the Olist Brazilian E-Commerce dataset.
 
 - Created raw and constrained core schemas, reusable analytical views, and data-quality checks for keys, relationships, values, and timestamp anomalies.
 - Developed four analyses using CTEs, conditional aggregation, percentile calculations, and window functions for rolling metrics and rankings.
-- Found that 62.36% of late-delivery orders had an average review score of 2 or lower, compared with 9.19% of early-delivery orders. This is a descriptive association, not evidence of causation.
+- Found that 62.36% of late-delivery orders had an average review score of 2 or lower, compared with 9.19% of early-delivery orders.
 
 `PostgreSQL`  `SQL`  `Python`  `KaggleHub`
 
