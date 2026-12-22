@@ -24,6 +24,7 @@ Built a modular pipeline to predict the next 24 hours of temperature from the pr
 
 - Implemented chronological data splits, train-only scaling, sliding-window generation, CNN–BiLSTM training, and global and horizon-level evaluation.
 - Reported test RMSE of 3.94 °C, MAE of 3.04 °C, correlation of 0.906, and R² of 0.745.
+- Evaluated forecast performance at each prediction horizon to assess how accuracy changed across the 24-hour forecast period.
 
 `Python` `Pandas` `scikit-learn` `TensorFlow` `Keras`
 
